@@ -28,4 +28,4 @@ jobs:
           registry: "registry.foundathyon.dev"
           url: "https://anschool2-0-a-n-a-h-i.foundathyon.dev"
           context: "anschool/anschool"
-          dockerfile: "anschool/anschool/Dockerfile"
+          dockerfile: "Dockerfile"
